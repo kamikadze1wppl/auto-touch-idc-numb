@@ -1,0 +1,6 @@
+id=auto-touch-idc-numb
+name=Auto Touch IDC – Reduced Sensitivity
+version=1.0
+versionCode=1
+author=s3b
+description=Automatically detects touchscreen input devices and applies reduced-sensitivity IDC profiles at boot (LineageOS / Samsung compatible).
